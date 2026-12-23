@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es-CL"><head><meta charset="utf-8"><title>Mi pasaporte de inicio 2027</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="estilos.css"></head><body>
+<header class="solo"><div class="w"><div class="brand"><b>Duoc</b> UC</div><div>Plan de Acompa&#241;amiento<br><strong>Estudiantes de inicio 2027</strong></div></div></header>
+<div class="demo" id="piloto" hidden>Prueba con datos ficticios.</div>
+<div class="hero"><div class="w"><h1>Peque&#241;os pasos. Un gran comienzo.</h1><p>Conoce tu carrera, descubre tu comunidad y completa tu pasaporte de inicio.</p></div></div>
+<main><div class="w">
+<form id="login" class="caja" hidden><h2>Ingresa a tu pasaporte</h2><label for="rut">RUT<input id="rut" autocomplete="off" maxlength="14" placeholder="12.345.678-9" required></label><p class="mut">Escr&#237;belo con d&#237;gito verificador.</p><button class="main">Ver mi pasaporte</button></form>
+<p id="msg" role="status"></p>
+<div id="vista" hidden><div class="grid"><div><div class="sh"><h2 id="e-t"></h2><button id="salir">Salir</button></div><div class="av"><span id="e-n" role="status"></span><span id="e-p"></span></div><div class="bar"><i id="e-b"></i></div><div id="acts"></div><p class="mut" id="e-f"></p></div>
+<aside><canvas id="pas" width="1080" height="1528" role="img"></canvas><div class="dl"><button class="main" id="png">Descargar mi pasaporte en PNG</button><button id="ppdf">Descargar mi pasaporte en PDF</button><p class="mut" id="e-m"></p></div></aside></div></div>
+</div></main><script src="config.js"></script><script src="js/comun.js"></script><script src="js/estudiante.js"></script></body></html>
